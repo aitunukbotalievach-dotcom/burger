@@ -1,0 +1,25 @@
+.container{
+    display: flex;
+    justify-content: center;
+    
+}
+.text{
+    display: flex;
+    justify-content: center;
+    
+}
+.box3 img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box4 img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.text{
+    display: flex;
+    justify-content: center;
+}
